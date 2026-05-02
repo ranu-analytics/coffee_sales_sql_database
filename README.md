@@ -400,7 +400,7 @@ monday-coffee-sql-analysis/
 
 ## 👤 Author
 
-**[Your Name]**  
+**RANU CHOUDHARY**  
 Data Analyst Trainee  
 📧 [choudharyranu54@gmail.com] | 🔗 [[LinkedIn](https://www.linkedin.com/in/ranu-choudhary-36aa6a325?utm_source=share_via&utm_content=profile&utm_medium=member_android)] | 💻 [https://github.com/ranu-analytics/Data-Analyst-Portfolio]
 
